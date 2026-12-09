@@ -23,5 +23,4 @@ make -C src -j 8 FC=mpiifx USE_MPI=true USE_NETCDF=true
 # module load intel
 # module load netcdf
 
-#cp ./run/cm1.exe $CONDA_PREFIX/bin/.
-cp ./run/cm1.exe ./workflow/.
+cp ./run/cm1.exe $CONDA_PREFIX/bin/.
